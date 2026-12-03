@@ -230,7 +230,6 @@ __marimo__/
 
 # Query cache and validation files specific to a particular environment
 tgrep_query_cache.pkl.gz
-.agents/
 
 # Intermediate C compilation artifacts
 *.o
